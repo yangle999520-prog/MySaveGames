@@ -1,0 +1,15 @@
+{
+	"VSync": "Off",
+	"TextureQuality": "Low",
+	"ShadowQuality": "Low",
+	"DetailLevel": "Low",
+	"AntiAliasing": "MSAA2x",
+	"ShaderQuality": "Low",
+	"EffectsQuality": "Low",
+	"MaxAnisotropy": "Off",
+	"PostProcessingQuality": "Low",
+	"ResolutionScale": "50.000000",
+	"Gamma": "0.072504",
+	"AudioSpeakerType": "TV",
+	"AudioDynamicRange": "Medium"
+}

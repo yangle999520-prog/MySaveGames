@@ -1,0 +1,4059 @@
+{
+	"cars": [
+		{
+			"carId": 0,
+			"driverIndex": 0,
+			"oldPhysicsTimeMs": 0,
+			"strategy":
+			{
+				"pitstopReason": "None",
+				"isStartTimeSet": false,
+				"startTimeMs": 0,
+				"isCarResetSet": false,
+				"carResetAtMs": 0,
+				"pitEntryPitlaneSessionTimeMs": 0,
+				"pitExitPitlaneSessionTime": 0,
+				"fastPosition": 0,
+				"carSetup":
+				{
+					"carName": "none",
+					"basicSetup":
+					{
+						"tyres":
+						{
+							"tyreCompound": 0,
+							"tyrePressure": []
+						},
+						"alignment":
+						{
+							"camber": [],
+							"toe": [],
+							"staticCamber": [],
+							"toeOutLinear": [],
+							"casterLF": 0,
+							"casterRF": 0,
+							"steerRatio": 0
+						},
+						"electronics":
+						{
+							"tC1": 0,
+							"tC2": 0,
+							"abs": 0,
+							"eCUMap": 0,
+							"fuelMix": 0,
+							"telemetryLaps": 0
+						},
+						"strategy":
+						{
+							"fuel": 0,
+							"nPitStops": 0,
+							"tyreSet": 0,
+							"frontBrakePadCompound": 0,
+							"rearBrakePadCompound": 0,
+							"pitStrategy": [],
+							"fuelPerLap": 0
+						}
+					},
+					"advancedSetup":
+					{
+						"mechanicalBalance":
+						{
+							"aRBFront": 0,
+							"aRBRear": 0,
+							"wheelRate": [],
+							"bumpStopRateUp": [],
+							"bumpStopRateDn": [],
+							"bumpStopWindow": [],
+							"brakeTorque": 0,
+							"brakeBias": 0
+						},
+						"dampers":
+						{
+							"bumpSlow": [],
+							"bumpFast": [],
+							"reboundSlow": [],
+							"reboundFast": []
+						},
+						"aeroBalance":
+						{
+							"rideHeight": [],
+							"rodLength": [],
+							"splitter": 0,
+							"rearWing": 0,
+							"brakeDuct": []
+						},
+						"drivetrain":
+						{
+							"preload": 0
+						}
+					},
+					"trackBopType": 0
+				},
+				"nextPitstopAtSessionTimeMs": 3872280,
+				"mandatoryPitstopNumber": -1,
+				"fuelPerLap": 3.7300000190734863,
+				"fuelPerMinute": 2.0548701286315918,
+				"lapTime": 108912,
+				"rainPitRandomizer": -0.014352854341268539,
+				"pitStopCounter": 0,
+				"driverTotalTimes": [ 0 ]
+			},
+			"pitSpeedingDetector":
+			{
+				"timeOverLimitS": 0,
+				"maxSpeedKmh": 0
+			},
+			"pitstopMFD":
+			{
+				"activePitStrategy": 0,
+				"tyreSet": 2,
+				"isDisabled": false,
+				"fuelToAdd": 0,
+				"fuelLimits":
+				{
+					"x": 0,
+					"y": 125
+				},
+				"refuellingAllowed": true,
+				"newTyreCompound": 0,
+				"tyreCompoundNames": [
+					"Dry",
+					"Wet"
+				],
+				"tyreToChange": [ false, false, false, false ],
+				"tyrePressures": [ 27.650001525878906, 27.650001525878906, 27.650001525878906, 27.650001525878906 ],
+				"tyrePressureLimits":
+				{
+					"x": 20.30000114440918,
+					"y": 35
+				},
+				"driverSwapAllowed": false,
+				"newDriverIndexForSwap": 0,
+				"newDriverNameToDisplay": "Brendan Iribe",
+				"driversNames": [
+					"Brendan Iribe"
+				],
+				"driversStintTotalTimeLeft": [ -1 ],
+				"hasDriversDoneAStint": [ false ],
+				"currentDriverIndex": 0,
+				"repairBody": true,
+				"repairSuspension": true,
+				"repairEngine": false,
+				"timeRequired": 33.302257537841797,
+				"mustServePenalty": false,
+				"servePenalty": false,
+				"changeBrakeDiscs": false,
+				"frontBrakeCompound": 0,
+				"rearBrakeCompound": 0,
+				"isValidForMandatory": false,
+				"isDriverSwapRequired": false,
+				"isTyreChangeRequired": false,
+				"isRefuellingRequired": false,
+				"isPitEntryValid": false,
+				"hasPitWindowRule": false,
+				"hasDriverStintRule": false,
+				"isDriverStintCompleted": false,
+				"missingMandatoryPitstops": 255,
+				"baseMandatoryPitstops": 0
+			},
+			"fuel":
+			{
+				"startingFuelOnLastLap": 52.396499633789063,
+				"totalFuelUsedInSession": 6.4293022155761719,
+				"fuelPerSingleLap": 3.2146511077880859,
+				"fuelPerKm": 0.55818301439285278,
+				"fuelLapCount": 2
+			},
+			"tyreSets": [
+				{
+					"tyreSet": 0,
+					"wearStatus": [
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						}
+					],
+					"state": "None"
+				},
+				{
+					"tyreSet": 1,
+					"wearStatus": [
+						{
+							"treadMM": [ 2.9354636669158936, 2.9294285774230957, 2.9232137203216553 ],
+							"grain": 0.10231455415487289,
+							"blister": 0,
+							"marblesLevel": 0.0035533411428332329,
+							"flatSpot": 0.0065858862362802029,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 2.9356963634490967, 2.9469506740570068, 2.957714319229126 ],
+							"grain": 0.33949381113052368,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0.0011491997865960002,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 2.8899986743927002, 2.8722546100616455, 2.8653554916381836 ],
+							"grain": 0.56991857290267944,
+							"blister": 0.034450344741344452,
+							"marblesLevel": 0.0038731847889721394,
+							"flatSpot": 0.00010525753168622032,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 2.880256175994873, 2.8996503353118896, 2.9299662113189697 ],
+							"grain": 0.51135116815567017,
+							"blister": 0,
+							"marblesLevel": 0.00074700993718579412,
+							"flatSpot": 0.00012761613470502198,
+							"isCriticalState": false
+						}
+					],
+					"state": "Light"
+				},
+				{
+					"tyreSet": 2,
+					"wearStatus": [
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						}
+					],
+					"state": "None"
+				},
+				{
+					"tyreSet": 3,
+					"wearStatus": [
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						}
+					],
+					"state": "None"
+				},
+				{
+					"tyreSet": 4,
+					"wearStatus": [
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						}
+					],
+					"state": "None"
+				},
+				{
+					"tyreSet": 5,
+					"wearStatus": [
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						}
+					],
+					"state": "None"
+				},
+				{
+					"tyreSet": 6,
+					"wearStatus": [
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						}
+					],
+					"state": "None"
+				},
+				{
+					"tyreSet": 7,
+					"wearStatus": [
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						}
+					],
+					"state": "None"
+				},
+				{
+					"tyreSet": 8,
+					"wearStatus": [
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						}
+					],
+					"state": "None"
+				},
+				{
+					"tyreSet": 9,
+					"wearStatus": [
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						}
+					],
+					"state": "None"
+				},
+				{
+					"tyreSet": 10,
+					"wearStatus": [
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						}
+					],
+					"state": "None"
+				},
+				{
+					"tyreSet": 11,
+					"wearStatus": [
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						}
+					],
+					"state": "None"
+				},
+				{
+					"tyreSet": 12,
+					"wearStatus": [
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						}
+					],
+					"state": "None"
+				},
+				{
+					"tyreSet": 13,
+					"wearStatus": [
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						}
+					],
+					"state": "None"
+				},
+				{
+					"tyreSet": 14,
+					"wearStatus": [
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						}
+					],
+					"state": "None"
+				},
+				{
+					"tyreSet": 15,
+					"wearStatus": [
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						}
+					],
+					"state": "None"
+				},
+				{
+					"tyreSet": 16,
+					"wearStatus": [
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						}
+					],
+					"state": "None"
+				},
+				{
+					"tyreSet": 17,
+					"wearStatus": [
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						}
+					],
+					"state": "None"
+				},
+				{
+					"tyreSet": 18,
+					"wearStatus": [
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						}
+					],
+					"state": "None"
+				},
+				{
+					"tyreSet": 19,
+					"wearStatus": [
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						}
+					],
+					"state": "None"
+				},
+				{
+					"tyreSet": 20,
+					"wearStatus": [
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						}
+					],
+					"state": "None"
+				},
+				{
+					"tyreSet": 21,
+					"wearStatus": [
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						}
+					],
+					"state": "None"
+				},
+				{
+					"tyreSet": 22,
+					"wearStatus": [
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						}
+					],
+					"state": "None"
+				},
+				{
+					"tyreSet": 23,
+					"wearStatus": [
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						}
+					],
+					"state": "None"
+				},
+				{
+					"tyreSet": 24,
+					"wearStatus": [
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						}
+					],
+					"state": "None"
+				},
+				{
+					"tyreSet": 25,
+					"wearStatus": [
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						}
+					],
+					"state": "None"
+				},
+				{
+					"tyreSet": 26,
+					"wearStatus": [
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						}
+					],
+					"state": "None"
+				},
+				{
+					"tyreSet": 27,
+					"wearStatus": [
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						}
+					],
+					"state": "None"
+				},
+				{
+					"tyreSet": 28,
+					"wearStatus": [
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						}
+					],
+					"state": "None"
+				},
+				{
+					"tyreSet": 29,
+					"wearStatus": [
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						}
+					],
+					"state": "None"
+				},
+				{
+					"tyreSet": 30,
+					"wearStatus": [
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						}
+					],
+					"state": "None"
+				},
+				{
+					"tyreSet": 31,
+					"wearStatus": [
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						}
+					],
+					"state": "None"
+				},
+				{
+					"tyreSet": 32,
+					"wearStatus": [
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						}
+					],
+					"state": "None"
+				},
+				{
+					"tyreSet": 33,
+					"wearStatus": [
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						}
+					],
+					"state": "None"
+				},
+				{
+					"tyreSet": 34,
+					"wearStatus": [
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						}
+					],
+					"state": "None"
+				},
+				{
+					"tyreSet": 35,
+					"wearStatus": [
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						}
+					],
+					"state": "None"
+				},
+				{
+					"tyreSet": 36,
+					"wearStatus": [
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						}
+					],
+					"state": "None"
+				},
+				{
+					"tyreSet": 37,
+					"wearStatus": [
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						}
+					],
+					"state": "None"
+				},
+				{
+					"tyreSet": 38,
+					"wearStatus": [
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						}
+					],
+					"state": "None"
+				},
+				{
+					"tyreSet": 39,
+					"wearStatus": [
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						}
+					],
+					"state": "None"
+				},
+				{
+					"tyreSet": 40,
+					"wearStatus": [
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						}
+					],
+					"state": "None"
+				},
+				{
+					"tyreSet": 41,
+					"wearStatus": [
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						}
+					],
+					"state": "None"
+				},
+				{
+					"tyreSet": 42,
+					"wearStatus": [
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						}
+					],
+					"state": "None"
+				},
+				{
+					"tyreSet": 43,
+					"wearStatus": [
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						}
+					],
+					"state": "None"
+				},
+				{
+					"tyreSet": 44,
+					"wearStatus": [
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						}
+					],
+					"state": "None"
+				},
+				{
+					"tyreSet": 45,
+					"wearStatus": [
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						}
+					],
+					"state": "None"
+				},
+				{
+					"tyreSet": 46,
+					"wearStatus": [
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						}
+					],
+					"state": "None"
+				},
+				{
+					"tyreSet": 47,
+					"wearStatus": [
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						}
+					],
+					"state": "None"
+				},
+				{
+					"tyreSet": 48,
+					"wearStatus": [
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						}
+					],
+					"state": "None"
+				},
+				{
+					"tyreSet": 49,
+					"wearStatus": [
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						}
+					],
+					"state": "None"
+				}
+			],
+			"startingTyreSets": [
+				{
+					"tyreSet": 0,
+					"wearStatus": [
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						}
+					],
+					"state": "None"
+				},
+				{
+					"tyreSet": 1,
+					"wearStatus": [
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						}
+					],
+					"state": "None"
+				},
+				{
+					"tyreSet": 2,
+					"wearStatus": [
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						}
+					],
+					"state": "None"
+				},
+				{
+					"tyreSet": 3,
+					"wearStatus": [
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						}
+					],
+					"state": "None"
+				},
+				{
+					"tyreSet": 4,
+					"wearStatus": [
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						}
+					],
+					"state": "None"
+				},
+				{
+					"tyreSet": 5,
+					"wearStatus": [
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						}
+					],
+					"state": "None"
+				},
+				{
+					"tyreSet": 6,
+					"wearStatus": [
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						}
+					],
+					"state": "None"
+				},
+				{
+					"tyreSet": 7,
+					"wearStatus": [
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						}
+					],
+					"state": "None"
+				},
+				{
+					"tyreSet": 8,
+					"wearStatus": [
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						}
+					],
+					"state": "None"
+				},
+				{
+					"tyreSet": 9,
+					"wearStatus": [
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						}
+					],
+					"state": "None"
+				},
+				{
+					"tyreSet": 10,
+					"wearStatus": [
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						}
+					],
+					"state": "None"
+				},
+				{
+					"tyreSet": 11,
+					"wearStatus": [
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						}
+					],
+					"state": "None"
+				},
+				{
+					"tyreSet": 12,
+					"wearStatus": [
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						}
+					],
+					"state": "None"
+				},
+				{
+					"tyreSet": 13,
+					"wearStatus": [
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						}
+					],
+					"state": "None"
+				},
+				{
+					"tyreSet": 14,
+					"wearStatus": [
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						}
+					],
+					"state": "None"
+				},
+				{
+					"tyreSet": 15,
+					"wearStatus": [
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						}
+					],
+					"state": "None"
+				},
+				{
+					"tyreSet": 16,
+					"wearStatus": [
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						}
+					],
+					"state": "None"
+				},
+				{
+					"tyreSet": 17,
+					"wearStatus": [
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						}
+					],
+					"state": "None"
+				},
+				{
+					"tyreSet": 18,
+					"wearStatus": [
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						}
+					],
+					"state": "None"
+				},
+				{
+					"tyreSet": 19,
+					"wearStatus": [
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						}
+					],
+					"state": "None"
+				},
+				{
+					"tyreSet": 20,
+					"wearStatus": [
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						}
+					],
+					"state": "None"
+				},
+				{
+					"tyreSet": 21,
+					"wearStatus": [
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						}
+					],
+					"state": "None"
+				},
+				{
+					"tyreSet": 22,
+					"wearStatus": [
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						}
+					],
+					"state": "None"
+				},
+				{
+					"tyreSet": 23,
+					"wearStatus": [
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						}
+					],
+					"state": "None"
+				},
+				{
+					"tyreSet": 24,
+					"wearStatus": [
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						}
+					],
+					"state": "None"
+				},
+				{
+					"tyreSet": 25,
+					"wearStatus": [
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						}
+					],
+					"state": "None"
+				},
+				{
+					"tyreSet": 26,
+					"wearStatus": [
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						}
+					],
+					"state": "None"
+				},
+				{
+					"tyreSet": 27,
+					"wearStatus": [
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						}
+					],
+					"state": "None"
+				},
+				{
+					"tyreSet": 28,
+					"wearStatus": [
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						}
+					],
+					"state": "None"
+				},
+				{
+					"tyreSet": 29,
+					"wearStatus": [
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						}
+					],
+					"state": "None"
+				},
+				{
+					"tyreSet": 30,
+					"wearStatus": [
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						}
+					],
+					"state": "None"
+				},
+				{
+					"tyreSet": 31,
+					"wearStatus": [
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						}
+					],
+					"state": "None"
+				},
+				{
+					"tyreSet": 32,
+					"wearStatus": [
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						}
+					],
+					"state": "None"
+				},
+				{
+					"tyreSet": 33,
+					"wearStatus": [
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						}
+					],
+					"state": "None"
+				},
+				{
+					"tyreSet": 34,
+					"wearStatus": [
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						}
+					],
+					"state": "None"
+				},
+				{
+					"tyreSet": 35,
+					"wearStatus": [
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						}
+					],
+					"state": "None"
+				},
+				{
+					"tyreSet": 36,
+					"wearStatus": [
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						}
+					],
+					"state": "None"
+				},
+				{
+					"tyreSet": 37,
+					"wearStatus": [
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						}
+					],
+					"state": "None"
+				},
+				{
+					"tyreSet": 38,
+					"wearStatus": [
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						}
+					],
+					"state": "None"
+				},
+				{
+					"tyreSet": 39,
+					"wearStatus": [
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						}
+					],
+					"state": "None"
+				},
+				{
+					"tyreSet": 40,
+					"wearStatus": [
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						}
+					],
+					"state": "None"
+				},
+				{
+					"tyreSet": 41,
+					"wearStatus": [
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						}
+					],
+					"state": "None"
+				},
+				{
+					"tyreSet": 42,
+					"wearStatus": [
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						}
+					],
+					"state": "None"
+				},
+				{
+					"tyreSet": 43,
+					"wearStatus": [
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						}
+					],
+					"state": "None"
+				},
+				{
+					"tyreSet": 44,
+					"wearStatus": [
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						}
+					],
+					"state": "None"
+				},
+				{
+					"tyreSet": 45,
+					"wearStatus": [
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						}
+					],
+					"state": "None"
+				},
+				{
+					"tyreSet": 46,
+					"wearStatus": [
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						}
+					],
+					"state": "None"
+				},
+				{
+					"tyreSet": 47,
+					"wearStatus": [
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						}
+					],
+					"state": "None"
+				},
+				{
+					"tyreSet": 48,
+					"wearStatus": [
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						}
+					],
+					"state": "None"
+				},
+				{
+					"tyreSet": 49,
+					"wearStatus": [
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						},
+						{
+							"treadMM": [ 3, 3, 3 ],
+							"grain": 0,
+							"blister": 0,
+							"marblesLevel": 0,
+							"flatSpot": 0,
+							"isCriticalState": false
+						}
+					],
+					"state": "None"
+				}
+			],
+			"currentTyreSet": 1,
+			"currentTyreCompound": 0,
+			"currentFrontBrakeCompound": 1,
+			"currentRearBrakeCompound": 1,
+			"lastSplitNpos": 0.32999998331069946,
+			"lapCount": 2,
+			"hotlapFirstLapArmed": false,
+			"filteredTimeAhead": 0,
+			"averageRelativeSpeed": 0.86304366588592529,
+			"carSetup":
+			{
+				"carName": "mclaren_720s_gt3",
+				"basicSetup":
+				{
+					"tyres":
+					{
+						"tyreCompound": 0,
+						"tyrePressure": [ 54, 54, 48, 48 ]
+					},
+					"alignment":
+					{
+						"camber": [ 2, 2, 0, 0 ],
+						"toe": [ 43, 43, 15, 15 ],
+						"staticCamber": [ -4.4020648002624512, -4.4020380973815918, -4.0638494491577148, -4.0638484954833984 ],
+						"toeOutLinear": [ 0.0015927336644381285, 0.0015925620682537556, 0.0002252930571557954, 0.00022528554836753756 ],
+						"casterLF": 11,
+						"casterRF": 11,
+						"steerRatio": 2
+					},
+					"electronics":
+					{
+						"tC1": 6,
+						"tC2": 6,
+						"abs": 6,
+						"eCUMap": 0,
+						"fuelMix": 0,
+						"telemetryLaps": 0
+					},
+					"strategy":
+					{
+						"fuel": 60,
+						"nPitStops": 0,
+						"tyreSet": 0,
+						"frontBrakePadCompound": 1,
+						"rearBrakePadCompound": 1,
+						"pitStrategy": [],
+						"fuelPerLap": 3.7300000190734863
+					}
+				},
+				"advancedSetup":
+				{
+					"mechanicalBalance":
+					{
+						"aRBFront": 1,
+						"aRBRear": 2,
+						"wheelRate": [ 2, 2, 3, 3 ],
+						"bumpStopRateUp": [ 5, 5, 2, 2 ],
+						"bumpStopRateDn": [ 0, 0, 10, 10 ],
+						"bumpStopWindow": [ 1, 1, 50, 50 ],
+						"brakeTorque": 20,
+						"brakeBias": 60
+					},
+					"dampers":
+					{
+						"bumpSlow": [ 20, 20, 20, 20 ],
+						"bumpFast": [ 23, 23, 30, 30 ],
+						"reboundSlow": [ 8, 8, 22, 22 ],
+						"reboundFast": [ 20, 20, 27, 27 ]
+					},
+					"aeroBalance":
+					{
+						"rideHeight": [ 6, 6, 0, 18 ],
+						"rodLength": [ 65.608383178710938, 65.608383178710938, 32.434482574462891, 32.434482574462891 ],
+						"splitter": 0,
+						"rearWing": 0,
+						"brakeDuct": [ 4, 4 ]
+					},
+					"drivetrain":
+					{
+						"preload": 6
+					}
+				},
+				"trackBopType": 31
+			}
+		}
+	],
+	"leaderLapCountAtStart": 0,
+	"isPitlaneOpen": true
+}
